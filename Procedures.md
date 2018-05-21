@@ -55,7 +55,7 @@
 2. Press the gear button at the top right of the screen -> Shutdown -> Restart. Go to Step 6.
 3. Remove [IEC C13](https://en.wikipedia.org/wiki/IEC_60320#C13/C14_coupler) power plug from jetson.
 4. Wait 1m.
-5. Plug [IEC C13](https://en.wikipedia.org/wiki/IEC_60320#C13/C14_coupler) power plug into jetson.
+5. Plug [IEC C13](#Micro-usb_plug) power plug into jetson.
 5. If Jetson doesn't turn back on or show anything on screen, escalate.
 6. Ensure that the Jetson starts up fully and is running the appropriate scripts.
 4. Wait 30 minutes for [OK] message on ticket before escalating or closing.
@@ -96,3 +96,12 @@
 1. Check on jetson for relevant error.
 2. Escalate.
 
+
+
+### Reference images:
+
+##### Micro-usb plug:
+![Micro-usb plug](https://upload.wikimedia.org/wikipedia/commons/d/db/MicroB_USB_Plug.jpg)
+
+##### IEC C13/14:
+![IEC C13/14](https://upload.wikimedia.org/wikipedia/commons/e/ec/IEC60320_C13.jpg)
