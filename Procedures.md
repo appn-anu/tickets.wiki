@@ -53,9 +53,9 @@
 
 1. Check power status of Jetson. If the screen is black, check that the screen is turned on. If the Jetson is off go to step 4.
 2. Press the gear button at the top right of the screen -> Shutdown -> Restart. Go to Step 6.
-3. Remove [IEC C13](https://en.wikipedia.org/wiki/IEC_60320#C13/C14_coupler) power plug from jetson.
+3. Remove the [IEC C13](#iec-c13c14) power plug from jetson.
 4. Wait 1m.
-5. Plug [IEC C13](#Micro-usb_plug) power plug into jetson.
+5. Plug [IEC C13](#iec-c13c14) power plug into jetson.
 5. If Jetson doesn't turn back on or show anything on screen, escalate.
 6. Ensure that the Jetson starts up fully and is running the appropriate scripts.
 4. Wait 30 minutes for [OK] message on ticket before escalating or closing.
