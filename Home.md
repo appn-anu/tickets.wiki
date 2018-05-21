@@ -1,6 +1,6 @@
 [Ticketing system](https://github.com/appf-anu/tickets/issues) for APPF ANU node.
 
-Kapacitor will create an issue here when an alert is triggered.
+Kapacitor will create an issue in this repository when an alert is triggered.
 
 Comment in the issue with the action taken/notes about the alert, and tag it with a relevant tag.
 
