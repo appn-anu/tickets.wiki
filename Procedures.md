@@ -14,6 +14,8 @@
 6. On the jetson, in the tab for the relevant script, press "Restart" at the top right.
 7. Wait 24 hours (spread) for [OK] message on ticket before escalating or closing.
 
+---
+
 ### Camera has failed
 
 **Causes:**
@@ -30,6 +32,8 @@
 6. Insert [micro-usb](#micro-usb-plug) power plug into raspberry pi, there should be lights on within the raspberry pi (red, green and orange). The particularly important ones are the green and orange lights on the ethernet port (port where the thickest, blue cable plugs in). If there are no lights, escalate.
 7. Wait 2 hours for [OK] message on ticket before escalating or closing.
 
+---
+
 ### Raspberry Pi has failed.
 
 **Causes:**
@@ -42,6 +46,8 @@
 2. Remove [micro-usb](#micro-usb-plug) power plug from Raspberry Pi.
 3. Insert [micro-usb](#micro-usb-plug) power plug into Raspberry Pi, there should be lights on within the raspberry pi (red, green and orange). The particularly important ones are the green and orange lights on the ethernet port (port where the thickest, blue cable plugs in). If there are no lights, escalate.
 4. Wait 30 minutes for [OK] message on ticket before escalating or closing.
+
+---
 
 ### Jetson has failed
 
@@ -59,6 +65,8 @@
 5. If Jetson doesn't turn back on or show anything on screen, escalate.
 6. Ensure that the Jetson starts up fully and is running the appropriate scripts.
 4. Wait 30 minutes for [OK] message on ticket before escalating or closing.
+
+---
 
 ### Lights have failed
 
@@ -78,6 +86,7 @@
 6. On the jetson, in the tab for the relevant script, press "Restart" at the top right.
 7. Wait 3 hours (deadman) or 24 hours (spread) for [OK] message on ticket before escalating or closing.
 
+---
 
 ### Chamber has run out of solarcalc file
 
@@ -96,7 +105,7 @@
 1. Check on jetson for relevant error.
 2. Escalate.
 
-
+---
 
 ### Reference images:
 
