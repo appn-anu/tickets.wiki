@@ -1,3 +1,5 @@
+(See [Procedures](https://github.com/appf-anu/tickets/wiki/Procedures) for all errors)
+
 Click on your error:
 
 [[OFF] Camera deadman](https://github.com/appf-anu/tickets/wiki/Procedures#camera-has-failed)
