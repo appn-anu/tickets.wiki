@@ -4,15 +4,15 @@
 
 *[CRIT] Chamber <chamber> temperature spread 3.00.*
 
+
 **Resolve by:**
 
-1. Ctrl-C the relevant script on jetson.
-2. Turn switch on chamber (side of blue column) to OFF position.
+1. Turn switch on chamber (side of blue column) to OFF position.
+2. Wait for at least 5 seconds.
 3. Turn switch on chamber to ON position.
 4. Wait for screen on chamber.
 5. Press SELECT on screen using stylus.
-6. On the jetson, in the tab for the relevant script, press "Restart" at the top right.
-7. Wait 24 hours (spread) for [OK] message on ticket before escalating or closing.
+6. Wait 24 hours (spread) for [OK] message on ticket before escalating or closing.
 
 ---
 
@@ -49,25 +49,6 @@
 
 ---
 
-### Jetson has failed
-
-**Causes:**
-
-*[OFF] RPi jetson deadman*
-
-**Resolve by:**
-
-1. Check power status of Jetson. If the screen is black, check that the screen is turned on. If the Jetson is off go to step 4.
-2. Press the gear button at the top right of the screen -> Shutdown -> Restart. Go to Step 6.
-3. Remove the [IEC C13](#iec-c13c14) power plug from jetson.
-4. Wait 1m.
-5. Plug [IEC C13](#iec-c13c14) power plug into jetson.
-5. If Jetson doesn't turn back on or show anything on screen, escalate.
-6. Ensure that the Jetson starts up fully and is running the appropriate scripts.
-4. Wait 30 minutes for [OK] message on ticket before escalating or closing.
-
----
-
 ### Lights have failed
 
 **Causes:**
@@ -82,9 +63,7 @@
 2. Switch lights off switch exists on light module.
 3. Ensure all lights within a chamber are off at the same time before turning them back on.
 4. Turn all lights back on.
-5. Ctrl-C the relevant script on jetson.
-6. On the jetson, in the tab for the relevant script, press "Restart" at the top right.
-7. Wait 3 hours (deadman) or 24 hours (spread) for [OK] message on ticket before escalating or closing.
+5. Wait 3 hours (deadman) or 24 hours (spread) for [OK] message on ticket before escalating or closing.
 
 ---
 
@@ -102,8 +81,12 @@
 
 **Resolve by:**
 
-1. Check on jetson for relevant error.
-2. Escalate.
+1. Turn switch on chamber (side of blue column) to OFF position.
+2. Wait for at least 5 seconds.
+3. Turn switch on chamber to ON position.
+4. Wait for screen on chamber.
+5. Press SELECT on screen using stylus.
+6. Wait 3-24 hours to check on the relevant Grafana dashboard if expected chamber pattern resumes, then close. If expected chamber settings do not resume or are still outside normal operation bounds, escalate.
 
 ---
 
